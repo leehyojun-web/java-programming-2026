@@ -43,3 +43,6 @@ public class Person extends Object {
 		return "Person [name=" + name + ", age=" + age + "]";
 	}
 }
+
+
+// protected string fieldsTostring()
